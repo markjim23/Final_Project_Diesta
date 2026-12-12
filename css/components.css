@@ -1,0 +1,43 @@
+#pc-explorer .muted { margin-bottom: 1rem; }
+.muted { color: var(--muted); }
+.explorer { padding: 1rem; }
+.pc-svg { display: block; width: 100%; max-width: 760px; margin: 0 auto; }
+
+.part { cursor: pointer; outline: none; }
+.pad { fill: transparent; stroke: transparent; stroke-width: 3; }
+.part:hover .pad, .part:focus-visible .pad { stroke: var(--accent); stroke-dasharray: 8 6; }
+.part.selected .pad { fill: rgba(53, 106, 230, 0.14); stroke: var(--accent); stroke-dasharray: none; }
+.label { font: 600 19px var(--heading-font); fill: var(--text); text-anchor: middle; }
+.chip { font: 700 16px var(--heading-font); fill: var(--text); text-anchor: middle; }
+.guides { fill: none; stroke: var(--accent); stroke-width: 2; stroke-dasharray: 6 6; pointer-events: none; }
+
+.part-buttons { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.6rem; margin-top: 1rem; }
+.part-buttons button, .dialog-close {
+  font: 600 1rem var(--body-font);
+  padding: 0.5rem 1rem;
+  background: var(--card);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  cursor: pointer;
+}
+.part-buttons button.selected { background: var(--accent); color: #FFFFFF; }
+
+dialog {
+  margin: auto;
+  width: min(560px, 100% - 2rem);
+  max-height: 90vh;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  color: var(--text);
+}
+dialog::backdrop { background: rgba(23, 26, 33, 0.5); }
+.dialog-body { padding: 1.5rem; }
+.dialog-body h3 { font-size: 1rem; margin-top: 1rem; }
+.dialog-body ul { padding-left: 1.2rem; }
+.dialog-close { float: right; }
+.dialog-picture { display: block; width: 100%; height: 150px; margin-top: 1rem; }
+
+@media (max-width: 600px) {
+  .label { font-size: 26px; }
+}

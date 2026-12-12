@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SPECORA | Explore. Learn. Understand.</title>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main>
+    <section class="hero container">
+      <h1>Explore. Learn. Understand.</h1>
+      <p>See what is inside a desktop computer, one part at a time.</p>
+      <a class="button" href="#pc-explorer">Explore the PC</a>
+    </section>
+
+    <section id="pc-explorer" class="container">
+      <h2>Inside a desktop PC</h2>
+      <p class="muted">Select a part to learn what it does.</p>
+      <div class="card explorer">
+        <svg class="pc-svg" viewBox="0 0 640 565" aria-label="Exploded view of a desktop PC">
+
+          <g class="part" id="part-motherboard" data-part="motherboard" tabindex="0" role="button" aria-label="Motherboard">
+            <rect class="pad" x="170" y="130" width="290" height="300" rx="12"/>
+            <g class="art">
+              <rect x="180" y="140" width="270" height="255" rx="10" fill="#24455c"/>
+              <path d="M305 220h55M265 260v55M320 365h100v-55" fill="none" stroke="#5f8fa8" stroke-width="3"/>
+              <rect x="225" y="180" width="80" height="80" rx="4" fill="#c9ced8"/>
+              <rect x="235" y="190" width="60" height="60" fill="#8b95a5"/>
+              <path d="M370 165v135M393 165v135" stroke="#101820" stroke-width="10"/>
+              <rect x="200" y="320" width="200" height="13" fill="#101820"/>
+              <rect x="200" y="350" width="55" height="28" fill="#8b95a5"/>
+              <g fill="#d4a94a">
+                <circle cx="192" cy="152" r="5"/><circle cx="438" cy="152" r="5"/>
+                <circle cx="192" cy="383" r="5"/><circle cx="438" cy="383" r="5"/>
+              </g>
+            </g>
+            <text class="label" x="315" y="421">Motherboard</text>
+          </g>
+
+          <!-- dashed lines show where each part fits -->
+          <path class="guides" d="M145 105L245 200M500 150L392 215M137 275H182M300 448V336M495 400L452 370"/>
+
+          <g class="part" id="part-cpu" data-part="cpu" tabindex="0" role="button" aria-label="CPU">
+            <rect class="pad" x="45" y="12" width="120" height="140" rx="12"/>
+            <g class="art">
+              <rect x="65" y="25" width="80" height="80" rx="6" fill="#2f7d5b"/>
+              <rect x="80" y="40" width="50" height="50" rx="4" fill="#c9ced8"/>
+              <path d="M70 110h70" stroke="#d4a94a" stroke-width="7" stroke-dasharray="3 5"/>
+            </g>
+            <text class="label" x="105" y="142">CPU</text>
+          </g>
+
+          <g class="part" id="part-ram" data-part="ram" tabindex="0" role="button" aria-label="RAM">
+            <rect class="pad" x="478" y="12" width="125" height="215" rx="12"/>
+            <g class="art">
+              <path d="M518 30v160M562 30v160" stroke="#356AE6" stroke-width="28"/>
+              <path d="M518 42v140M562 42v140" stroke="#171A21" stroke-width="14" stroke-dasharray="24 12"/>
+              <path d="M504 35v150M548 35v150" stroke="#d4a94a" stroke-width="5" stroke-dasharray="4 3"/>
+            </g>
+            <text class="label" x="540" y="216">RAM</text>
+          </g>
+
+          <g class="part" id="part-storage" data-part="storage" tabindex="0" role="button" aria-label="Storage">
+            <rect class="pad" x="12" y="215" width="135" height="135" rx="12"/>
+            <g class="art">
+              <rect x="25" y="240" width="110" height="72" rx="8" fill="#3a3f4b"/>
+              <rect x="37" y="250" width="86" height="38" rx="4" fill="#E5E7EB"/>
+              <text class="chip" x="80" y="275">SSD</text>
+              <path d="M40 302h50" stroke="#d4a94a" stroke-width="8" stroke-dasharray="4 3"/>
+            </g>
+            <text class="label" x="80" y="340">Storage</text>
+          </g>
+
+          <g class="part" id="part-gpu" data-part="gpu" tabindex="0" role="button" aria-label="GPU">
+            <rect class="pad" x="165" y="440" width="295" height="120" rx="12"/>
+            <g class="art">
+              <rect x="180" y="450" width="260" height="70" rx="10" fill="#2b2f3a"/>
+              <g fill="#4a5162" stroke="#c9ced8" stroke-width="10" stroke-dasharray="6 8">
+                <circle cx="250" cy="485" r="24"/><circle cx="370" cy="485" r="24"/>
+              </g>
+              <path d="M220 524h120" stroke="#d4a94a" stroke-width="8" stroke-dasharray="5 3"/>
+              <rect x="440" y="446" width="8" height="84" fill="#9aa3b2"/>
+            </g>
+            <text class="label" x="310" y="552">GPU</text>
+          </g>
+
+          <g class="part" id="part-psu" data-part="psu" tabindex="0" role="button" aria-label="PSU">
+            <rect class="pad" x="478" y="360" width="150" height="165" rx="12"/>
+            <g class="art">
+              <rect x="495" y="375" width="115" height="110" rx="8" fill="#4b5263"/>
+              <circle cx="552" cy="430" r="44" fill="#2b2f3a"/>
+              <circle cx="552" cy="430" r="26" fill="none" stroke="#9aa3b2" stroke-width="20" stroke-dasharray="7 13"/>
+            </g>
+            <text class="label" x="552" y="512">PSU</text>
+          </g>
+        </svg>
+
+        <div class="part-buttons">
+          <button type="button" data-part="cpu">CPU</button>
+          <button type="button" data-part="gpu">GPU</button>
+          <button type="button" data-part="motherboard">Motherboard</button>
+          <button type="button" data-part="ram">RAM</button>
+          <button type="button" data-part="storage">Storage</button>
+          <button type="button" data-part="psu">PSU</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="part-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-body">
+      <form method="dialog"><button class="dialog-close">Close</button></form>
+      <h2 id="dialog-title"></h2>
+      <p id="dialog-full" class="muted"></p>
+      <svg id="dialog-picture" class="dialog-picture" aria-hidden="true"></svg>
+      <h3>What it is</h3><p id="dialog-what"></p>
+      <h3>Primary function</h3><p id="dialog-job"></p>
+      <h3>Why it matters</h3><p id="dialog-why"></p>
+      <h3>Basic specifications</h3><ul id="dialog-specs"></ul>
+      <h3>Real-world examples</h3><p id="dialog-examples"></p>
+    </div>
+  </dialog>
+
+  <footer id="site-footer"></footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/components-data.js"></script>
+  <script src="js/explorer.js"></script>
+</body>
+</html>

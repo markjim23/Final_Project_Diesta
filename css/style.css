@@ -1,0 +1,90 @@
+/* 1. Colors and fonts used across the whole site */
+:root {
+  --bg: #F7F8FA;
+  --card: #FFFFFF;
+  --text: #171A21;
+  --muted: #737985;
+  --accent: #356AE6;
+  --border: #E5E7EB;
+  --heading-font: "Sora", "Segoe UI", sans-serif;
+  --body-font: "Source Sans 3", "Segoe UI", sans-serif;
+}
+
+/* 2. Basics */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--body-font);
+  font-size: 1.1rem;
+  line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+main { flex: 1; }
+h1, h2, h3 { font-family: var(--heading-font); line-height: 1.2; }
+
+/* 3. Reusable pieces */
+.container { width: min(1100px, 100% - 2rem); margin-inline: auto; }
+.button {
+  display: inline-block;
+  background: var(--accent);
+  color: #FFFFFF;
+  padding: 0.7rem 1.4rem;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+}
+.button:hover { filter: brightness(0.9); }
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1.5rem;
+}
+
+/* 4. Navigation */
+#site-header { background: var(--card); border-bottom: 1px solid var(--border); }
+.nav {
+  display: flex;
+  flex-wrap: wrap;            /* lets links drop to a new line on phones */
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1rem 0;
+}
+.logo {
+  font-family: var(--heading-font);
+  font-weight: 700;
+  font-size: 1.3rem;
+  color: var(--text);
+  text-decoration: none;
+}
+.nav-links { display: flex; flex-wrap: wrap; gap: 1.25rem; list-style: none; }
+.nav-links a { color: var(--muted); text-decoration: none; }
+.nav-links a:hover, .nav-links a.active { color: var(--accent); }
+.nav-links .soon { color: var(--muted); opacity: 0.5; }
+
+/* 5. Homepage */
+.hero { padding: 4rem 0; }
+.hero h1 { font-size: clamp(2rem, 6vw, 3.5rem); }
+.hero p { color: var(--muted); margin: 1rem 0 1.5rem; }
+#pc-explorer { padding-bottom: 4rem; }
+#pc-explorer h2 { margin-bottom: 1rem; }
+.placeholder {
+  min-height: 320px;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  color: var(--muted);
+}
+
+/* 6. Footer */
+#site-footer {
+  border-top: 1px solid var(--border);
+  padding: 1.5rem 1rem;
+  text-align: center;
+  color: var(--muted);
+}
