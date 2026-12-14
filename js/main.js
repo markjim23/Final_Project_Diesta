@@ -6,11 +6,21 @@ const pages = [
   { name: "Guide", file: "guide.html", ready: true },
   { name: "About", file: "about.html", ready: true },
   { name: "Contact", file: "contact.html", ready: true },
-  { name: "Cart", file: "cart.html", ready: false },
+  { name: "Cart", file: "cart.html", ready: true },
   { name: "Sign in", file: "login.html", ready: true }
 ];
 
 const currentPage = window.location.pathname.split("/").pop() || "index.html";
+
+// Reads the same saved cart that cart.js writes
+function navCartCount() {
+  try {
+    const cart = JSON.parse(localStorage.getItem("specora_cart")) || [];
+    return cart.reduce((total, item) => total + item.quantity, 0);
+  } catch (error) {
+    return 0;
+  }
+}
 
 function buildLink(page) {
   // When signed in, "Sign in" becomes "Sign out"
@@ -21,7 +31,8 @@ function buildLink(page) {
     return `<li><span class="soon" title="Coming soon">${page.name}</span></li>`;
   }
   const activeClass = page.file === currentPage ? "active" : "";
-  return `<li><a class="${activeClass}" href="${page.file}">${page.name}</a></li>`;
+  const label = page.file === "cart.html" ? `Cart (${navCartCount()})` : page.name;
+  return `<li><a class="${activeClass}" href="${page.file}">${label}</a></li>`;
 }
 
 function renderHeader() {
@@ -38,5 +49,6 @@ function renderHeader() {
 }
 
 renderHeader();
+window.addEventListener("pageshow", renderHeader); // refreshes after Back
 document.getElementById("site-footer").innerHTML =
   "<p>SPECORA is an academic project for learning PC hardware.</p>";

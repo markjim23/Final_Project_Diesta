@@ -12,6 +12,8 @@ function getCart() {
 
 function saveCart(cart) {
   localStorage.setItem(CART_KEY, JSON.stringify(cart));
+  // New: redraw the navigation so its count stays current
+  if (typeof renderHeader === "function") renderHeader();
 }
 
 function addToCart(id) {
