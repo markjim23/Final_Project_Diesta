@@ -1,0 +1,37 @@
+.components-page { padding-top: 3rem; padding-bottom: 3rem; }
+.intro, .full-name { color: var(--muted); }
+.intro { margin: 0.75rem 0 1.25rem; }
+
+.jump-links { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 2rem 0; }
+.jump-links a {
+  padding: 0.5rem 1rem;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: var(--text);
+  text-decoration: none;
+}
+.jump-links a:hover { border-color: var(--accent); color: var(--accent); }
+
+.component {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  align-items: start;
+  gap: 2rem;
+  margin-bottom: 1.5rem;
+}
+.component img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  background: var(--bg);
+  border-radius: 8px;
+}
+.component h3 { font-size: 1rem; margin-top: 1rem; }
+.component ul { padding-left: 1.2rem; }
+.back-to-top { display: inline-block; margin-top: 1rem; color: var(--accent); }
+
+/* Phones: picture on top, text below */
+@media (max-width: 700px) {
+  .component { grid-template-columns: 1fr; }
+}

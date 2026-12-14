@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200">
+  <!-- Each view is a window onto one drawing, such as parts.svg#cpu -->
+  <view id="cpu" viewBox="0 0 300 200"/>
+  <view id="gpu" viewBox="1000 0 300 200"/>
+  <view id="motherboard" viewBox="2000 0 300 200"/>
+  <view id="ram" viewBox="3000 0 300 200"/>
+  <view id="storage" viewBox="4000 0 300 200"/>
+  <view id="psu" viewBox="5000 0 300 200"/>
+
+  <!-- CPU -->
+  <g transform="translate(150 100) scale(1.6) translate(-105 -69)">
+    <rect x="65" y="25" width="80" height="80" rx="6" fill="#2f7d5b"/>
+    <rect x="80" y="40" width="50" height="50" rx="4" fill="#c9ced8"/>
+    <path d="M70 110h70" stroke="#d4a94a" stroke-width="7" stroke-dasharray="3 5"/>
+  </g>
+
+  <!-- GPU -->
+  <g transform="translate(1150 100) translate(-314 -488)">
+    <rect x="180" y="450" width="260" height="70" rx="10" fill="#2b2f3a"/>
+    <g fill="#4a5162" stroke="#c9ced8" stroke-width="10" stroke-dasharray="6 8">
+      <circle cx="250" cy="485" r="24"/><circle cx="370" cy="485" r="24"/>
+    </g>
+    <path d="M220 524h120" stroke="#d4a94a" stroke-width="8" stroke-dasharray="5 3"/>
+    <rect x="440" y="446" width="8" height="84" fill="#9aa3b2"/>
+  </g>
+
+  <!-- Motherboard -->
+  <g transform="translate(2150 100) scale(0.7) translate(-315 -268)">
+    <rect x="180" y="140" width="270" height="255" rx="10" fill="#24455c"/>
+    <path d="M305 220h55M265 260v55M320 365h100v-55" fill="none" stroke="#5f8fa8" stroke-width="3"/>
+    <rect x="225" y="180" width="80" height="80" rx="4" fill="#c9ced8"/>
+    <rect x="235" y="190" width="60" height="60" fill="#8b95a5"/>
+    <path d="M370 165v135M393 165v135" stroke="#101820" stroke-width="10"/>
+    <rect x="200" y="320" width="200" height="13" fill="#101820"/>
+    <rect x="200" y="350" width="55" height="28" fill="#8b95a5"/>
+    <g fill="#d4a94a">
+      <circle cx="192" cy="152" r="5"/><circle cx="438" cy="152" r="5"/>
+      <circle cx="192" cy="383" r="5"/><circle cx="438" cy="383" r="5"/>
+    </g>
+  </g>
+
+  <!-- RAM -->
+  <g transform="translate(3150 100) scale(1.1) translate(-539 -110)">
+    <path d="M518 30v160M562 30v160" stroke="#356AE6" stroke-width="28"/>
+    <path d="M518 42v140M562 42v140" stroke="#171A21" stroke-width="14" stroke-dasharray="24 12"/>
+    <path d="M504 35v150M548 35v150" stroke="#d4a94a" stroke-width="5" stroke-dasharray="4 3"/>
+  </g>
+
+  <!-- Storage -->
+  <g transform="translate(4150 100) scale(1.9) translate(-80 -276)">
+    <rect x="25" y="240" width="110" height="72" rx="8" fill="#3a3f4b"/>
+    <rect x="37" y="250" width="86" height="38" rx="4" fill="#E5E7EB"/>
+    <text x="80" y="275" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="16" fill="#171A21">SSD</text>
+    <path d="M40 302h50" stroke="#d4a94a" stroke-width="8" stroke-dasharray="4 3"/>
+  </g>
+
+  <!-- PSU -->
+  <g transform="translate(5150 100) scale(1.5) translate(-552 -430)">
+    <rect x="495" y="375" width="115" height="110" rx="8" fill="#4b5263"/>
+    <circle cx="552" cy="430" r="44" fill="#2b2f3a"/>
+    <circle cx="552" cy="430" r="26" fill="none" stroke="#9aa3b2" stroke-width="20" stroke-dasharray="7 13"/>
+  </g>
+</svg>

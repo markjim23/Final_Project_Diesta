@@ -2,7 +2,7 @@
 // When we finish a page, change its "ready" value to true.
 const pages = [
   { name: "Home", file: "index.html", ready: true },
-  { name: "Components", file: "components.html", ready: false },
+  { name: "Components", file: "components.html", ready: true },
   { name: "Products", file: "products.html", ready: false },
   { name: "Guide", file: "guide.html", ready: false },
   { name: "About", file: "about.html", ready: false },
