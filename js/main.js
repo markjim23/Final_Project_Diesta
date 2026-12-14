@@ -1,5 +1,4 @@
 // The navigation lives here so every page can share it.
-// When we finish a page, change its "ready" value to true.
 const pages = [
   { name: "Home", file: "index.html", ready: true },
   { name: "Components", file: "components.html", ready: true },
@@ -8,14 +7,16 @@ const pages = [
   { name: "About", file: "about.html", ready: true },
   { name: "Contact", file: "contact.html", ready: true },
   { name: "Cart", file: "cart.html", ready: false },
-  { name: "Sign in", file: "login.html", ready: false }
+  { name: "Sign in", file: "login.html", ready: true }
 ];
 
-// The file name of the page we are on, for example "about.html".
 const currentPage = window.location.pathname.split("/").pop() || "index.html";
 
-// Turns one page from the list into one navigation item.
 function buildLink(page) {
+  // When signed in, "Sign in" becomes "Sign out"
+  if (page.file === "login.html" && localStorage.getItem("specora_user")) {
+    return `<li><a href="login.html" id="sign-out">Sign out</a></li>`;
+  }
   if (!page.ready) {
     return `<li><span class="soon" title="Coming soon">${page.name}</span></li>`;
   }
@@ -23,12 +24,19 @@ function buildLink(page) {
   return `<li><a class="${activeClass}" href="${page.file}">${page.name}</a></li>`;
 }
 
-document.getElementById("site-header").innerHTML = `
-  <nav class="nav container">
-    <a class="logo" href="index.html">SPECORA</a>
-    <ul class="nav-links">${pages.map(buildLink).join("")}</ul>
-  </nav>
-`;
+function renderHeader() {
+  document.getElementById("site-header").innerHTML = `
+    <nav class="nav container">
+      <a class="logo" href="index.html">SPECORA</a>
+      <ul class="nav-links">${pages.map(buildLink).join("")}</ul>
+    </nav>
+  `;
+  const signOutLink = document.getElementById("sign-out");
+  if (signOutLink) {
+    signOutLink.addEventListener("click", () => localStorage.removeItem("specora_user"));
+  }
+}
 
+renderHeader();
 document.getElementById("site-footer").innerHTML =
   "<p>SPECORA is an academic project for learning PC hardware.</p>";

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign in | SPECORA</title>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/info.css">
+  <link rel="stylesheet" href="css/login.css">
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main class="container info-page">
+    <div class="card login-card">
+      <div id="signed-out">
+        <h1>Welcome to SPECORA</h1>
+        <p class="note">Demo sign-in only. No account is checked, so don’t type a real password.</p>
+        <form id="login-form" novalidate>
+          <label for="email">Email address</label>
+          <input id="email" type="email" placeholder="demo@specora.test" autocomplete="off">
+          <p class="error" id="email-error"></p>
+
+          <label for="password">Password</label>
+          <input id="password" type="password" autocomplete="off">
+          <p class="error" id="password-error"></p>
+
+          <label><input type="checkbox" id="show-password"> Show password</label>
+          <button type="submit" class="button">Sign in</button>
+        </form>
+      </div>
+
+      <div id="signed-in" hidden>
+        <h1>You’re signed in</h1>
+        <p class="success">Demo sign-in successful.</p>
+        <p>Welcome, <strong id="user-email"></strong></p>
+        <button type="button" class="button" id="sign-out-button">Sign out</button>
+      </div>
+
+      <p><a href="index.html">Back to Home</a></p>
+    </div>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script src="js/main.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>
