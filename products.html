@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products | SPECORA</title>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/products.css">
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main class="container products-page">
+    <h1>Products</h1>
+    <p class="intro">Demo products with made-up names and simulated prices. Nothing here is for sale.</p>
+
+    <div class="toolbar">
+      <input type="search" id="search" placeholder="Search products" aria-label="Search products">
+      <p>Items in cart: <strong id="cart-count">0</strong></p>
+    </div>
+    <div class="filters" id="filters"></div>
+
+    <p class="card" id="no-results" hidden>No products match. Try another search or category.</p>
+    <div class="product-grid" id="product-grid"></div>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/components-data.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/catalog.js"></script>
+</body>
+</html>
