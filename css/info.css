@@ -1,0 +1,29 @@
+.info-page { padding-top: 3rem; padding-bottom: 3rem; }
+.info-page h2 { font-size: 1.3rem; margin-bottom: 0.5rem; }
+.info-page a:not(.button) { color: var(--accent); }
+.intro { color: var(--muted); margin: 0.75rem 0 2rem; }
+.mission { margin-bottom: 1.25rem; }
+.info-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.25rem; }
+.info-grid ul { padding-left: 1.2rem; }
+.contact-grid { grid-template-columns: 1fr 2fr; align-items: start; }
+.page-action { margin-top: 1.5rem; }
+
+label { display: block; font-weight: 600; margin-top: 1rem; }
+input, textarea {
+  width: 100%;
+  font: inherit;
+  color: var(--text);
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 0.6rem 0.8rem;
+}
+textarea { resize: vertical; }
+[aria-invalid="true"] { border-color: #B3261E; }
+.error { color: #B3261E; font-size: 0.95rem; }
+form .button { border: 0; cursor: pointer; font: 600 1rem var(--body-font); margin-top: 0.5rem; }
+.success { color: #1E6B3A; font-weight: 600; margin-top: 1rem; }
+
+@media (max-width: 700px) {
+  .info-grid, .contact-grid { grid-template-columns: 1fr; }
+}

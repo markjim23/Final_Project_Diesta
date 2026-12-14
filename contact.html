@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | SPECORA</title>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/info.css">
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main class="container info-page">
+    <h1>Contact</h1>
+    <p class="intro">Have a question or feedback about SPECORA? Try the form below.</p>
+
+    <div class="info-grid contact-grid">
+      <section class="card">
+        <h2>Contact information</h2>
+        <p><strong>Placeholders only:</strong></p>
+        <p>Email: your-email@example.com</p>
+        <p>Phone: [phone number]</p>
+        <p>Location: [school name]</p>
+        <p><a href="about.html">About SPECORA</a></p>
+      </section>
+
+      <section class="card">
+        <h2>Send a message</h2>
+        <p>Demo form: nothing is sent or saved.</p>
+        <form id="contact-form" novalidate>
+          <label for="name">Full name</label>
+          <input id="name" type="text" autocomplete="name" required>
+          <p class="error" id="name-error"></p>
+
+          <label for="email">Email address</label>
+          <input id="email" type="email" autocomplete="email" required>
+          <p class="error" id="email-error"></p>
+
+          <label for="subject">Subject</label>
+          <input id="subject" type="text" required>
+          <p class="error" id="subject-error"></p>
+
+          <label for="message">Message</label>
+          <textarea id="message" rows="5" required></textarea>
+          <p class="error" id="message-error"></p>
+
+          <button type="submit" class="button">Submit</button>
+        </form>
+        <p class="success" id="form-success" role="status" hidden>Success! Your form passed the checks. This is a demo, so no message was sent.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script src="js/main.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>
