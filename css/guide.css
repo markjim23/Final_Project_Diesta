@@ -1,0 +1,26 @@
+.guide { padding-top: 3rem; padding-bottom: 3rem; }
+.guide h2 { margin: 2.5rem 0 0.75rem; }
+.intro { color: var(--muted); margin: 0.75rem 0 1.25rem; }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem; }
+.actions a:not(.button), .credit a { color: var(--accent); }
+
+/* On narrow screens only the table scrolls sideways */
+.table-wrap {
+  overflow-x: auto;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+table { width: 100%; min-width: 640px; border-collapse: collapse; }
+th, td {
+  padding: 0.9rem 1rem;
+  border-bottom: 1px solid var(--border);
+  text-align: left;
+  vertical-align: top;
+}
+thead th { font-family: var(--heading-font); font-size: 0.95rem; background: var(--bg); }
+tbody tr:last-child > * { border-bottom: 0; }
+
+.video-card { max-width: 770px; }
+video { display: block; width: 100%; height: auto; background: #000000; border-radius: 8px; }
+.credit { color: var(--muted); font-size: 0.95rem; margin-top: 0.75rem; }

@@ -4,7 +4,7 @@ const pages = [
   { name: "Home", file: "index.html", ready: true },
   { name: "Components", file: "components.html", ready: true },
   { name: "Products", file: "products.html", ready: false },
-  { name: "Guide", file: "guide.html", ready: false },
+  { name: "Guide", file: "guide.html", ready: true },
   { name: "About", file: "about.html", ready: false },
   { name: "Contact", file: "contact.html", ready: false },
   { name: "Cart", file: "cart.html", ready: false },
