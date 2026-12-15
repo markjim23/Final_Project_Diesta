@@ -1,0 +1,15 @@
+.checkout-grid { display: grid; grid-template-columns: 2fr 3fr; gap: 1.25rem; align-items: start; }
+.checkout-grid[hidden] { display: none; }
+.checkout-grid > * { min-width: 0; }
+fieldset { border: 1px solid var(--border); border-radius: 8px; padding: 0 1rem 0.75rem; margin: 0.5rem 0 1rem; }
+legend { font-weight: 600; padding: 0 0.4rem; }
+fieldset label { font-weight: 400; margin-top: 0.5rem; }
+input[type="radio"] { width: auto; margin-right: 0.4rem; }
+.order-line { display: flex; align-items: center; gap: 1rem; padding: 0.75rem 0; border-bottom: 1px solid var(--border); }
+.order-line img { width: 72px; height: auto; background: var(--bg); border-radius: 8px; }
+.total { font-size: 1.3rem; margin: 1rem 0; }
+#confirmation-view { max-width: 640px; margin: 0 auto; overflow-wrap: anywhere; }
+
+@media (max-width: 800px) {
+  .checkout-grid { grid-template-columns: 1fr; }
+}

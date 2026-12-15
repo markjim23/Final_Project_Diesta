@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout | SPECORA</title>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/info.css">
+  <link rel="stylesheet" href="css/checkout.css">
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main class="container info-page">
+    <div id="checkout-view">
+      <h1>Checkout</h1>
+      <p class="intro">Simulation only: no payment is taken and nothing is delivered. Use made-up details.</p>
+      <p class="card" id="checkout-empty" hidden>Your cart is empty. <a href="products.html">Browse products</a></p>
+
+      <div class="checkout-grid" id="checkout-content">
+        <section class="card">
+          <h2>Order summary</h2>
+          <div id="order-summary"></div>
+          <p class="total">Total: <strong id="order-total"></strong></p>
+          <a href="cart.html">Edit cart</a>
+        </section>
+
+        <form class="card" id="checkout-form" novalidate>
+          <h2>Customer information</h2>
+          <label for="name">Full name</label>
+          <input id="name" type="text">
+          <p class="error" id="name-error"></p>
+          <label for="email">Email address</label>
+          <input id="email" type="email">
+          <p class="error" id="email-error"></p>
+          <label for="phone">Phone number</label>
+          <input id="phone" type="tel" placeholder="09XXXXXXXXX">
+          <p class="error" id="phone-error"></p>
+          <label for="address">Billing address</label>
+          <textarea id="address" rows="3"></textarea>
+          <p class="error" id="address-error"></p>
+
+          <fieldset>
+            <legend>Payment method (simulated)</legend>
+            <label><input type="radio" name="payment" value="Cash on Delivery (simulated)" checked> Cash on Delivery</label>
+            <label><input type="radio" name="payment" value="GCash (simulated)"> GCash</label>
+            <label><input type="radio" name="payment" value="Card (simulated)"> Card</label>
+          </fieldset>
+          <p>No card numbers, PINs or account details are needed.</p>
+          <button type="submit" class="button">Confirm demo order</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="card" id="confirmation-view" hidden>
+      <h1>Demo order confirmed</h1>
+      <p class="success">Your simulated order was recorded. No payment was made.</p>
+      <p>Order reference: <strong id="order-ref"></strong></p>
+      <p>Customer: <span id="order-name"></span></p>
+      <p>Payment method: <span id="order-payment"></span></p>
+      <div id="confirmed-items"></div>
+      <p class="total">Total: <strong id="confirmed-total"></strong></p>
+      <a class="button" href="products.html">Back to Products</a>
+    </div>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script src="js/main.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/checkout.js"></script>
+</body>
+</html>

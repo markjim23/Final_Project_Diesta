@@ -1,7 +1,7 @@
 .cart-page { padding-top: 3rem; padding-bottom: 3rem; }
 .intro, .cart-category { color: var(--muted); }
 .intro { margin: 0.75rem 0 1.5rem; }
-.cart-page a { display: inline-block; margin-top: 1.25rem; color: var(--accent); }
+.cart-page a:not(.button) { display: inline-block; margin-top: 1.25rem; color: var(--accent); }
 
 .cart-item {
   display: grid;
@@ -26,7 +26,6 @@
 button:disabled { opacity: 0.5; cursor: not-allowed; }
 .summary { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; font-size: 1.3rem; }
 .summary[hidden] { display: none; }
-.summary .button { border: 0; font: 600 1rem var(--body-font); }
 
 @media (max-width: 850px) {
   .cart-item { grid-template-columns: 90px 1fr; }
